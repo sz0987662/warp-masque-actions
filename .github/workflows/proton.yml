@@ -32,6 +32,9 @@ jobs:
         env:
           PROTON_USER: ${{ secrets.PROTON_USER }}
           PROTON_PASS: ${{ secrets.PROTON_PASS }}
+          # 正常情况下不用填：脚本运行时会自己拉当前 Proton 客户端版本。
+          # 万一上游 versions.yml 取不到，才需要手动指定（纯 x.y.z）。
+          # PROTON_VERSION: '6.2.0'
         run: |
           set -euo pipefail
           if [ -z "${PROTON_USER:-}" ] || [ -z "${PROTON_PASS:-}" ]; then

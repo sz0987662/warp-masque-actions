@@ -15,4 +15,4 @@ worker/package-lock.json
 !worker/dist/
 
 pnpm-lock.yaml
-pnpm-workspace.yaml
+pnpm-workspace.yaml__pycache__/
